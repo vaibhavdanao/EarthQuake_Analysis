@@ -1,0 +1,30 @@
+tabel 1 	 tabel 2
+1	           1
+2	           1
+4	           2
+5	           2
+null	           3
+null	          null
+so give a inner,left,right,full and left anti join in spark
+
+
+create schema with for following columns 
+column id,emp_name,salary,date  and datatype is integer,string,number,date
+
+
+schema = StructType([
+
+         StructField("id",IntegerType(),True),
+         StructField("emp_name",StringType(),True),
+         StructField("salary",IntegerType(),True),
+         StructField("date",DateType(),True),
+         
+])
+
+Read a csv file without header and create dataframe
+
+df = spark.read.format("csv")\
+          .option("header",False)\
+          .option("")
+
+df.(column_name).isnull().show()          
